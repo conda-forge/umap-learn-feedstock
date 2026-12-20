@@ -1,6 +1,6 @@
 {% set name = "umap-learn" %}
-{% set version = "0.6.0" %}
-{% set sha256 = "2f56945fdf8470efc12dc79c91d8a091a33d1e03ea3251d76e019da8e3617c38" %}
+{% set version = "0.6.1" %}
+{% set sha256 = "967fa6538cb24b1146eb2c95fe38c706bba28cdf07ff1a6db0908e534cb6e94d" %}
 
 package:
   name: {{ name|lower }}
